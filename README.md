@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Akshya R
 
-<!--
-**AKSHYARAM/AkshyaRam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year B.Tech Biotechnology student at Bannari Amman Institute of Technology (2023–2027), interested in bioinformatics and molecular biology.
 
-Here are some ideas to get you started:
+## Experience
+- Research Intern, IISc (2026): non-thermal plasma seed treatment and biochemical estimations
+- In-plant Trainee, NPCIL Kudankulam (Feb 2025)
+- Intern, Value Health, Coimbatore
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Publication
+Co-author of a 2026 paper on machine learning identification of antimicrobial peptides from plant proteomes (*Biochemical and Cellular Archives*)
+
+## Skills
+- Sequence alignment: BLAST, Clustal Omega
+- Phylogenetics: MEGA
+- Databases: NCBI, UniProt, PDB, Ensembl
+- Molecular biology basics, NGS concepts, lab documentation, MS Excel     
